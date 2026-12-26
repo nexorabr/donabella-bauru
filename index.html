@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Dona Bella | Moda feminina em Bauru</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cx:#26272a;--cx2:#1a1b1d;--lj:#e8741e;--cr:#f3ede4;--tx:#1c1c1e;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Sora,sans-serif;background:var(--cr);color:var(--tx);line-height:1.55;font-size:16px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.08}
+.w{padding:0 var(--pad);max-width:1180px;margin:0 auto}
+section{padding:72px 0}
+.dark{background:var(--cx);color:var(--cr)}
+.lab{display:inline-block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--lj);margin-bottom:14px}
+.dark .lab{color:#f2a15f}
+h2{font-size:clamp(32px,8vw,56px);margin-bottom:18px}
+header{position:sticky;top:0;z-index:20;background:var(--cx2);color:var(--cr);display:flex;align-items:center;justify-content:space-between;padding:10px var(--pad);min-height:60px}
+header .lg{display:flex;align-items:center;gap:8px;font-family:Marcellus,serif;font-size:21px;letter-spacing:.04em}
+.man{width:22px;height:auto;color:var(--lj)}
+.bt,.bt2{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;font-weight:600;font-size:15px;text-decoration:none;background:var(--lj);color:#1a0f06;border:0}
+.bt:hover{background:#f58a37}
+.bt2{background:transparent;color:var(--cr);border:1.5px solid rgba(243,237,228,.5)}
+header .bt{min-height:42px;padding:0 16px;font-size:14px}
+/* topo: caixa cinza com letreiro */
+.topo{background:var(--cx);color:var(--cr);padding:0;position:relative}
+.topo .foto{aspect-ratio:3/2.2;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .caixa{padding:34px var(--pad) 48px;position:relative}
+.topo h1{font-size:clamp(46px,13.5vw,96px);letter-spacing:.01em;margin:6px 0 14px}
+.topo h1 em{font-style:normal;color:var(--lj)}
+.topo p{max-width:30em;opacity:.9;margin-bottom:24px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.letreiro{height:3px;background:linear-gradient(90deg,var(--lj),transparent);margin-bottom:24px;width:140px}
+.faixa{background:var(--lj);color:#1a0f06;padding:20px var(--pad);display:flex;gap:16px;align-items:center;justify-content:center;text-align:left;flex-wrap:wrap}
+.faixa b{font-family:Marcellus,serif;font-size:44px;font-weight:400;line-height:1}
+.faixa span{font-weight:600;font-size:14px;max-width:16em}
+/* vitrine */
+.itens{display:grid;gap:34px;margin-top:30px}
+.item{background:var(--cx);color:var(--cr);border-radius:4px;overflow:hidden;display:grid;min-width:0}
+.item .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.item .tx{padding:24px var(--pad) 28px;position:relative;min-width:0}
+.item .n{font-family:Marcellus,serif;color:var(--lj);font-size:15px;letter-spacing:.15em}
+.item h3{font-size:30px;margin:6px 0 8px}
+.item p{opacity:.85;margin-bottom:18px}
+/* loja */
+.loja{display:grid;gap:28px;min-width:0}
+.loja .pic img{width:100%;border-radius:4px;object-fit:cover}
+.loja p{margin-bottom:14px;max-width:34em}
+.frase{font-family:Marcellus,serif;font-size:clamp(24px,6vw,38px);line-height:1.25;margin:26px 0}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.gal .pic img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.gal .l{grid-column:1/-1}.gal .l .pic img{aspect-ratio:16/9}
+/* depoimentos */
+.deps{display:grid;gap:18px;margin-top:26px}
+figure{border:1px solid rgba(243,237,228,.22);padding:24px;border-radius:4px}
+blockquote{font-family:Marcellus,serif;font-size:21px;line-height:1.35;margin-bottom:14px}
+figcaption{font-weight:600;color:#f2a15f;font-size:14px}figcaption small{display:block;font-weight:400;opacity:.75;color:var(--cr);font-size:12px}
+/* pedido */
+[data-pedido]{background:#fff;border-radius:4px;padding:24px;margin-top:22px;border:1px solid #ddd3c4}
+[data-pedido] fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+[data-pedido] legend{font-family:Marcellus,serif;font-size:24px;margin-bottom:12px}
+[data-pedido] label:has(input[type=checkbox]){border:1.5px solid #cfc4b3;border-radius:4px;padding:10px 14px;background:var(--cr)}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--cx);color:var(--cr);border-color:var(--cx)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--lj);outline-offset:2px}
+[data-pedido] input[type=text]{border:1.5px solid #cfc4b3;border-radius:4px;padding:0 12px;margin:6px 0 16px;font-family:inherit;background:#fff}
+[data-msg]{background:var(--cr);border-left:4px solid var(--lj);padding:12px 14px;margin-bottom:16px;font-size:15px}
+[data-pedido] .bt{width:100%}
+/* duvidas */
+details{border-bottom:1px solid #cfc4b3}
+summary{font-weight:600;padding:8px 0}
+details p{padding:0 0 18px;max-width:36em}
+/* horario */
+.hr{display:grid;gap:28px}
+.hr ul{list-style:none;padding:0}
+.hr li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(243,237,228,.2)}
+.hr li span:last-child{color:#f2a15f;font-weight:600;text-align:right}
+.ender{font-family:Marcellus,serif;font-size:26px;line-height:1.25;margin:10px 0 20px}
+footer{background:var(--cx2);color:var(--cr);padding:28px var(--pad) 36px;font-size:13px;opacity:1;text-align:center}
+@media(min-width:860px){
+ section{padding:110px 0}
+ .topo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px;height:calc(100vh - 60px);max-height:820px}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .caixa{display:flex;flex-direction:column;justify-content:center;padding:40px 6vw}
+ .itens{grid-template-columns:1fr 1fr;gap:28px}
+ .loja{grid-template-columns:1fr 1fr;align-items:center;gap:56px}
+ .gal{grid-template-columns:repeat(4,1fr)}.gal .l{grid-column:span 2}
+ .deps{grid-template-columns:1fr 1fr}
+ .hr{grid-template-columns:1fr 1fr;gap:70px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* contraste 2026-12-20 */#vitrine .lab,#galeria .lab,#pedido .lab,#duvidas .lab{color:#a84c08}
+</style></head><body>
+<header><div class="lg"><svg class="man" viewBox="0 0 40 90" aria-hidden="true"><path d="M20 4c3 0 5 2 5 5 0 2-1 4-2 5l9 6c1 6 1 14-1 22H9c-2-8-2-16-1-22l9-6c-1-1-2-3-2-5 0-3 2-5 5-5z" fill="currentColor"/><rect x="19" y="50" width="2" height="34" fill="currentColor"/><rect x="11" y="84" width="18" height="2.5" rx="1" fill="currentColor"/></svg><span>Dona Bella</span></div>
+<a data-btn data-botao-topo class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></header>
+<main>
+<section class="topo" style="padding:0">
+<div class="foto"><img src="img/hero.jpg" alt="Fachada da Dona Bella acesa à noite, com o manequim laranja do logo" width="720" height="640"></div>
+<div class="caixa"><div class="letreiro" data-abre="0"></div><span class="lab" data-abre="0" style="color:#f2a15f">Moda feminina · Centro de Bauru</span>
+<h1 data-abre="1">Dona <em>Bella</em></h1>
+<p data-abre="2">Vestidos, tricôs, calças e acessórios para todos os tamanhos e estilos. Escolha aqui e peça pelo WhatsApp.</p>
+<div class="row" data-abre="3" data-cta-topo><a data-btn class="bt" href="#vitrine">Ver a vitrine</a><a data-btn class="bt2" href="#pedido">Montar meu pedido</a></div></div></section>
+<div class="faixa"><b>4,9</b><span>nota no Google, com 107 avaliações de clientes</span></div>
+<section id="vitrine"><div class="w"><span class="lab">A vitrine</span><h2>Escolha a peça, a conversa já começa pronta</h2><p>Toque em pedir e o WhatsApp abre com a mensagem escrita. Os valores e tamanhos a loja passa na conversa.</p>
+<div class="itens"><article class="item" data-entra="foto"><div class="pic"><img src="img/flow-look.jpg" alt="Tricôs" loading="lazy"></div>
+<div class="tx"><span class="n">01</span><h3>Tricôs</h3><p>Tricô laranja, do jeito que a loja mostra</p><a data-btn class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20tric%C3%B4s." target="_blank" rel="noopener">Pedir tricôs no WhatsApp</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/calca.jpg" alt="Calças de efeito couro" loading="lazy"></div>
+<div class="tx"><span class="n">02</span><h3>Calças de efeito couro</h3><p>Calça preta de efeito couro, corte reto aberto</p><a data-btn class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site%20e%20quero%20saber%20das%20cal%C3%A7as%20de%20efeito%20couro." target="_blank" rel="noopener">Pedir calças no WhatsApp</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/flow-arara.jpg" alt="Vestidos" loading="lazy"></div>
+<div class="tx"><span class="n">03</span><h3>Vestidos</h3><p>Vestidos em todas as cores da arara</p><a data-btn class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20vestidos." target="_blank" rel="noopener">Pedir vestidos no WhatsApp</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/flow-vitrine.jpg" alt="Vitrine de vestidos" loading="lazy"></div>
+<div class="tx"><span class="n">04</span><h3>Looks da vitrine</h3><p>Conjuntos montados em manequim, para escolher olhando</p><a data-btn class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site%20e%20quero%20ver%20os%20vestidos%20da%20vitrine." target="_blank" rel="noopener">Pedir looks no WhatsApp</a></div></article>
+<article class="item" data-entra="foto"><div class="pic"><img src="img/flow-acess.jpg" alt="Acessórios" loading="lazy"></div>
+<div class="tx"><span class="n">05</span><h3>Acessórios</h3><p>Bolsas, colares e brincos para fechar o look</p><a data-btn class="bt" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20acess%C3%B3rios." target="_blank" rel="noopener">Pedir acessórios no WhatsApp</a></div></article>
+</div></div></section>
+<section class="dark" id="loja"><div class="w loja"><div data-entra="foto"><div class="pic"><img src="img/sinal.jpg" alt="Letreiro Dona Bella na caixa cinza-escura" loading="lazy" style="aspect-ratio:auto"></div></div>
+<div><span class="lab">A loja</span><h2>Uma caixa cinza que acende a rua</h2><p>A caixa cinza-escura, o letreiro iluminado e o manequim laranja da marca estão na R. Araújo Leite, no Centro de Bauru.</p>
+<p>Por dentro, as clientes contam de loja grande, completa, com opções para todos os tamanhos e estilos.</p>
+<p class="frase" data-palavras>Moda para mulher, com atendimento que as clientes elogiam.</p>
+<a data-btn class="bt" href="#horario">Ver horário e endereço</a></div></div></section>
+<section id="galeria"><div class="w"><span class="lab">De perto</span><h2>Um pouco da Dona Bella</h2>
+<div class="gal"><div class="l" data-entra="foto"><div class="pic"><img src="img/flores.jpg" alt="Mesa com flores e mimos da loja" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/tricot.jpg" alt="Tricô laranja" loading="lazy"></div></div>
+<div data-entra="foto"><div class="pic"><img src="img/noite.jpg" alt="Fachada à noite" loading="lazy" style="object-position:center 30%"></div></div>
+</div></div></section>
+<section class="dark" id="depoimentos"><div class="w"><span class="lab">Quem já foi</span><h2>Elas contam</h2><p>Avaliações reais de clientes no Google.</p><div class="deps"><figure data-entra="sobe"><blockquote>“Loja grande e repleta de peças lindas!! Moda para mulher e com preço ótimo”</blockquote><figcaption>Bruna G. <small>5 estrelas, no Google</small></figcaption></figure><figure data-entra="sobe"><blockquote>“Atendimento maravilhoso! Impecável do inicio ao fim. Roupas lindas, versáteis, com vários tamanhos e preços ótimos”</blockquote><figcaption>Isabelle B. <small>5 estrelas, no Google</small></figcaption></figure><figure data-entra="sobe"><blockquote>“Maravilhosa, meninas super atenciosas!”</blockquote><figcaption>Helen S. <small>5 estrelas, no Google</small></figcaption></figure><figure data-entra="sobe"><blockquote>“Loja super completa, com opções para todos os tamanhos e estilos! Também tem acessórios, como bolsas, colares, brincos etc.... As vendedoras são ótimas!!”</blockquote><figcaption>Luciana M. <small>5 estrelas, no Google</small></figcaption></figure></div></div></section>
+<section id="pedido"><div class="w"><span class="lab">Monte o pedido</span><h2>O que você quer ver hoje?</h2><p>Marque o que interessa e envie. A mensagem vai escrita para o WhatsApp da loja.</p>
+<form data-pedido="5514998005889" data-oi="Oi, Dona Bella! Vim pelo site e quero" data-verbo="ver" data-vazio="conhecer as peças" data-fim="Podem me mostrar o que tem e os valores?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="tricôs" checked>Tricôs</label><label><input type="checkbox" value="calças de efeito couro">Calças de efeito couro</label><label><input type="checkbox" value="vestidos">Vestidos</label><label><input type="checkbox" value="blusas">Blusas</label><label><input type="checkbox" value="acessórios">Acessórios</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Tamanho, ocasião, cor que você gosta">
+<p data-msg aria-live="polite">Oi, Dona Bella! Vim pelo site e quero conhecer as peças.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5514998005889" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section id="duvidas" style="padding-top:0"><div class="w"><span class="lab">Dúvidas</span><h2>Perguntas rápidas</h2>
+<details><summary>Como faço para pedir?</summary><p>Escolha a peça na vitrine ou monte o pedido acima. O WhatsApp abre com a mensagem pronta, é só enviar.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a loja passa na conversa pelo WhatsApp.</p></details>
+<details><summary>Tem tamanhos variados?</summary><p>As clientes contam que a loja tem opções para todos os tamanhos e estilos. Pergunte pelo seu tamanho no WhatsApp.</p></details>
+<details><summary>Tem acessórios?</summary><p>Sim, segundo as avaliações: bolsas, colares e brincos, entre outros.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Posso ir até a loja?</summary><p>Pode. Fica na R. Araújo Leite, 31-60, Centro, Bauru. O horário está logo abaixo.</p></details></div></section>
+<section class="dark" id="horario"><div class="w hr"><div><span class="lab">Horário</span><h2>Quando passar por lá</h2><ul>
+<li><span>Segunda a sexta</span><span>09:30 às 18:30</span></li><li><span>Sábado</span><span>09:30 às 17:00</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div>
+<div><span class="lab">Endereço</span><p class="ender">R. Araújo Leite, 31-60<br>Centro, Bauru - SP<br>CEP 17012-432</p><div class="row"><a data-btn class="bt" href="https://maps.google.com/?cid=15176586138256320839" target="_blank" rel="noopener">Abrir no mapa</a><a data-btn class="bt2" href="https://wa.me/5514998005889?text=Oi%2C%20Dona%20Bella%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp</a></div></div></div></section>
+</main><footer>Dona Bella · Moda feminina · Centro, Bauru-SP · (14) 99800-5889</footer>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
